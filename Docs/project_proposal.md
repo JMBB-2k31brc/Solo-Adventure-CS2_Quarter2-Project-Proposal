@@ -84,4 +84,5 @@ Flowchart
 ## 📂 GitHub Repository Link  
 Paste your GitHub repository link here:  
 https://github.com/JMBB-2k31brc/Solo-Adventure-CS2_Quarter2-Project-Proposal
+
 ---
