@@ -76,6 +76,21 @@ Flowchart
 
 
 
+## 📅 Team Members & Task Schedule
+
+* **Team Setup:** Solo Project
+* **Member:** Jeff Mikhaeil B. Belante
+
+| Milestone / Phase | Task Description | Target Date | Status |
+| :--- | :--- | :--- | :--- |
+| **Milestone 1** | Set up GitHub repository, `members.txt`, and `Docs/` folder | Dec 9, 2026 | Completed |
+| **Milestone 1** | Complete Project Proposal (Objectives, Logic Plan, Wireframe, Schedule) | Dec 10, 2026 | In Progress |
+| **Milestone 1** | Message teacher to confirm solo setup & submit repo link on Classroom | Dec 11, 2026 | Pending |
+| **Milestone 2** | Build core JSON load/save functions and menu navigation loop | Dec 12–13, 2026 | Planned |
+| **Milestone 2** | Implement Add, View, Update, Delete (CRUD) & `datetime` sorting | Dec 14–16, 2026 | Planned |
+| **Milestone 3** | Add input validation, summary statistics, edge-case testing & final cleanup | Dec 17–18, 2026 | Planned |
+
+
 ## 📂 GitHub Repository Link  
 Paste your GitHub repository link here:  
 https://github.com/JMBB-2k31brc/Solo-Adventure-CS2_Quarter2-Project-Proposal
